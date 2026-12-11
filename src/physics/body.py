@@ -7,3 +7,4 @@ class Body:
     mass: float
     position: tuple[float, float]
     velocity: tuple[float, float]
+    radius: float = 0.0
